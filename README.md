@@ -40,7 +40,7 @@ not want to rebuild the list from scratch.
 
 ## Live web app
 
-Live link coming soon (Vercel deploy is a publish step).
+Live link: https://packpal-6889k702j-aryanch1.vercel.app
 
 ## Design
 
